@@ -4,6 +4,9 @@
 
 > **Plugless, BIOS-safe, Secure-Boot-friendly Low-Power SoC mode for AMD Ryzen 7000HX ("Dragon Range") laptops** — cuts AC idle SoC power from **~10 W (`1.10 V`) → ~2.5 W (`0.80 V`)**, saves **~10 W** total package power, and drops idle temperatures by **6–10 °C** — without unplugging your charger, disabling `Microsoft AC Adapter`, flashing/modding BIOS, or disabling Secure Boot.
 
+> [!WARNING]
+> **Disclaimer — Use at Your Own Risk**: This open-source project interacts with undocumented AMD MP1 SMU power-management registers via Microsoft-signed `PawnIO`. While it performs **zero BIOS / SPI Flash / UEFI NVRAM writes** (any effect is 100% volatile and resets on reboot), hardware/BIOS variations or aggressive PBO Curve Optimizer undervolts / RAM overclocks may still cause temporary freezes, WHEA errors, or BSODs. **Always save your work before testing**, run a manual stability check before installing the optional auto-start task, and remember this software is provided **"AS IS"** under the [MIT License](LICENSE) with **no warranty** — the authors assume no liability for crashes, unsaved data loss, anti-cheat compatibility issues, or system-specific problems.
+
 ---
 
 ## Why This Exists
