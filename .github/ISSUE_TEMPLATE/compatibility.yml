@@ -1,0 +1,27 @@
+name: "CPU 兼容性反馈 / CPU compatibility"
+description: "报告某个机型和 BIOS 的实际结果。Report a laptop and firmware combination."
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请在标题补充 CPU 型号和电脑型号。仅提交已有结果，无需为反馈而切换模式、重试或忽略限制。
+        Include the CPU and device model in the title. Only share results you already have.
+        This issue is public. Remove identifiers before posting.
+  - type: textarea
+    id: report
+    attributes:
+      label: "兼容性结果 / Compatibility report"
+      description: |
+        在程序中点击“复制兼容性结果”，检查内容后粘贴。请勿粘贴完整诊断日志、用户名或序列号。
+        Use Copy compatibility report. Review it first. Do not paste a full diagnostic log, username or serial number.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "运行情况 / Observations"
+      description: |
+        可补充负载、外接电源是否变化、稳定性和错误码。没有测试的项目可留空。
+        Optional details include workload, changes in external power, stability and error ID.
